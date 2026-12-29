@@ -1,5 +1,8 @@
-## BASALT-Esports
+## BASALT
 
+**BASALT-Esports · the bedrock layer of Asian CS2**
+
+Basalt is the stone that cools into the crust — dense, quiet, holding up everything above it. We build the same layer for this region: a continuous competitive path from open qualifiers to professional play.
 BASALT — the bedrock layer of Asian CS2. Basalt is the stone that cools into the crust and holds everything above it; we build the same layer for this region.
 
 <!--
