@@ -1,4 +1,6 @@
-## Hi there 👋
+## BASALT-Esports
+
+BASALT — the bedrock layer of Asian CS2. Basalt is the stone that cools into the crust and holds everything above it; we build the same layer for this region.
 
 <!--
 **BASALT-Esports/BASALT-Esports** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
